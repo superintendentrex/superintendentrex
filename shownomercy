@@ -1,1 +1,12 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="120">
+  <rect width="100%" height="100%" fill="none"/>
+
+  <text x="250" y="75"
+       
+        font-size="60"
+        font-weight="bold"
+        text-anchor="middle">
+   <tspan fill="#960505">n</tspan><tspan fill="#750000">o</tspan> <tspan fill="#750000">m</tspan><tspan fill="#750000">e</tspan><tspan fill="#5C0000">r</tspan><tspan fill="#5C0000">c</tspan><tspan fill="#540000">y</tspan><tspan fill="#540000">.</tspan><tspan fill="#540000">"</tspan>
+  </text>
+</svg>
