@@ -1,3 +1,7 @@
-<h1 align="center">
-  <img src="rainbow.svg" width="400">
-</h1>
+<p align="center">
+  <img src="iwill.svg" width="300">
+</p>
+
+<p align="right">
+<img src="shownomercy.svg" width="300">
+</p>
